@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0559_000.yaml, hash: 'sha256:a4fca00961c00163e48c3716f3fce2d864df0698694100acd04ed87d1cd15b8f'}
-  - {seq: 1, filename: KR6q0559_001.yaml, hash: 'sha256:9e08d802ddd775ba0478ba54d66300f6ceac2fbe362f5a26d803b9e76254b9c6'}
+  - {seq: 0, filename: KR6q0559_000.yaml, hash: 'sha256:b9d16e621f8d7060c34ab7c1151c4b5e1ba71efe384f03d1507853b483e2125b'}
+  - {seq: 1, filename: KR6q0559_001.yaml, hash: 'sha256:00e2cde11586931aa40490c54ab1a37e96356429c788c141d097f4a0ce784c34'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0559_000.markers.yaml, hash: 'sha256:6cf3c9b8cae56fea8e066d1ae1891563e5ca63a3cc6d179a4c9fe20cd5d6dac8'}
-  - {seq: 1, role: markers, filename: assets/KR6q0559_001.markers.yaml, hash: 'sha256:6eca3d6e4c4314ca2569e3c7fb002bb6e6b9d1110e0863fd6f20ac185a8195f9'}
+  - {seq: 0, role: markers, filename: assets/KR6q0559_000.markers.yaml, hash: 'sha256:d3e138a0bab1bd743e694cd663552f5d443db07a495d97aa45aaeae44784b12d'}
+  - {seq: 1, role: markers, filename: assets/KR6q0559_001.markers.yaml, hash: 'sha256:6706a19061e26304504d7f5d3a0ce68ae6df2af3eeab170214cc46133ca2a0ef'}
 table_of_contents:
 - ref:
     seq: 0
@@ -427,7 +427,4 @@ table_of_contents:
   label: 附水絃法禪師語錄
   type: mulu
   level: 1
-hash: sha256:933c7d9856486d1b50329706ce5833718eecdf4ecb2b96c5b16c07a1f68d218d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:60190404bef37f074eaff2569251818a935bcb2a68f297586fac23e66d25aff6
