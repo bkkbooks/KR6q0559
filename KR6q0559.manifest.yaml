@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0559/v1
 canonical_location: https://kanripo.org/bkk/KR6q0559/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 卓峰玨禪師語錄
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0559_000.yaml, hash: 'sha256:b9d16e621f8d7060c34ab7c1151c4b5e1ba71efe384f03d1507853b483e2125b'}
-  - {seq: 1, filename: KR6q0559_001.yaml, hash: 'sha256:00e2cde11586931aa40490c54ab1a37e96356429c788c141d097f4a0ce784c34'}
+  - {seq: 0, filename: KR6q0559_000.yaml, hash: 'sha256:add464bc23a658b74933d63ba823ae9f4f6f42e43c5018a303a60489ef4df007'}
+  - {seq: 1, filename: KR6q0559_001.yaml, hash: 'sha256:29441cfbf7d6568f3aed639007afe905023ecb78088a1b873715339837305692'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0559_000.markers.yaml, hash: 'sha256:d3e138a0bab1bd743e694cd663552f5d443db07a495d97aa45aaeae44784b12d'}
-  - {seq: 1, role: markers, filename: assets/KR6q0559_001.markers.yaml, hash: 'sha256:6706a19061e26304504d7f5d3a0ce68ae6df2af3eeab170214cc46133ca2a0ef'}
+  - {seq: 0, role: markers, filename: assets/KR6q0559_000.markers.yaml, hash: 'sha256:5217b17677403d720e93eaeb671a3d537378e38f06fe8c6a2a27e80da50b398b'}
+  - {seq: 1, role: markers, filename: assets/KR6q0559_001.markers.yaml, hash: 'sha256:9a0b1bd3aceb4bfe6136cee87329970eff6fb7796488415776493ae4cb31cde8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -427,4 +427,7 @@ table_of_contents:
   label: 附水絃法禪師語錄
   type: mulu
   level: 1
-hash: sha256:60190404bef37f074eaff2569251818a935bcb2a68f297586fac23e66d25aff6
+hash: sha256:5cceda055ab5582b22cb0886bd03e8a7eecb42b5e3af931c09fb9ecbddbbcb22
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
