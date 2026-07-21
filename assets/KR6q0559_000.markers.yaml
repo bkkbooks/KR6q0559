@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6q0559/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6q0559_J_000-0339a, 'n': 0339a, ed: J, source_xml_id: J39.B444.0339a}
   - {type: line-break, offset: 0, content: '', id: KR6q0559_J_000-0339a01, ed: J, 'n': 0339a01}
   - {type: substitution, offset: 5, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
@@ -228,6 +228,5 @@ markers:
   - {type: line-break, offset: 866, content: '', id: KR6q0559_J_000-0339b30, ed: J, 'n': 0339b30}
   - {type: page-break, offset: 866, content: '', id: KR6q0559_J_000-0339c, 'n': 0339c, ed: J, source_xml_id: J39.B444.0339c}
   - {type: line-break, offset: 866, content: '', id: KR6q0559_J_000-0339c01, ed: J, 'n': 0339c01}
-  body: []
   back: []
-hash: sha256:5217b17677403d720e93eaeb671a3d537378e38f06fe8c6a2a27e80da50b398b
+hash: sha256:4d780e873548e3fc5727a1f2f9c2429de658d67ed4d59ea806afa63453a99dc0

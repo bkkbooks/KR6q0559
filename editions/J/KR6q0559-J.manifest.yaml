@@ -19,17 +19,17 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0559_000-J.yaml, hash: 'sha256:b9d16e621f8d7060c34ab7c1151c4b5e1ba71efe384f03d1507853b483e2125b'}
+  - {seq: 0, filename: KR6q0559_000-J.yaml, hash: 'sha256:b1ad614b5e7d4a45b8ab7fd6bfb28cd6e74d1ad2ae08a97d68df3b31d88466cc'}
   - {seq: 1, filename: KR6q0559_001-J.yaml, hash: 'sha256:00e2cde11586931aa40490c54ab1a37e96356429c788c141d097f4a0ce784c34'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0559_000-J.markers.yaml, hash: 'sha256:d3112537e03dd663aa7c3bb042b411261f60cb802fb16120378c8ba88b979281'}
+  - {seq: 0, role: markers, filename: assets/KR6q0559_000-J.markers.yaml, hash: 'sha256:acc0f68d588e7bbd6629e59532c598ab8fce23f8dddd478c48e6e461bd51a9c6'}
   - {seq: 1, role: markers, filename: assets/KR6q0559_001-J.markers.yaml, hash: 'sha256:566236fce498647a74228ccb6968810012ef21e51b3601d11a9a8731e3f35e80'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0559_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0559_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 超原序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0559_J_000-mulu-3
     span:
-    - front
+    - body
     - 264
     - 264
   label: 藍理序
@@ -425,4 +425,4 @@ table_of_contents:
   label: 附水絃法禪師語錄
   type: mulu
   level: 1
-hash: sha256:f849d6d95da9a1bbf0660940a7f583f18b517f3b9aa6c522c6afeed07b7be71d
+hash: sha256:1ab7633d6d19b2007770d1dddf4be386197d30985c29948c197b4cc9d3a359ca
